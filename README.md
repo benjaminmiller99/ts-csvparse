@@ -1,13 +1,9 @@
-# RFC-4180 CSV Line Parser
+# RFC-4180 CSV row parser
 
-Efficiently parse CSV lines without external dependencies.
+Parses a single CSV line while correctly handling quotes and escape characters. I built this to avoid pulling in heavy third-party packages. It runs entirely on the standard library, keeping your bundle size small and startup latency at zero. No background services or external calls required.
 
-Purely uses the standard library.
-
-```typescript
 ```
 csvline.ts
 ```
-```
 
-Refer to the accompanying test code for examples on how to use it.
+Check the test file located next to the source code to see how to wire it up.
